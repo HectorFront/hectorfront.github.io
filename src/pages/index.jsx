@@ -7,6 +7,10 @@ const tools = [
     { name: "Next.js", stars: "⭐⭐⭐⭐", color: "hover:bg-black", img: "/assets/next.png" },
     { name: "React", stars: "⭐⭐⭐⭐🌟", color: "hover:bg-blue-500", img: "/assets/react.webp" },
     { name: "TypeScript", stars: "⭐⭐⭐⭐", color: "hover:bg-blue-700", img: "/assets/typescript.jpg" },
+    { name: "Webpack", stars: "⭐⭐⭐⭐🌟", color: "hover:bg-sky-700", img: "/assets/webpack.png" },
+    { name: "Vite", stars: "⭐⭐⭐⭐", color: "hover:bg-purple-700", img: "/assets/vite.png" },
+    { name: "Node.js", stars: "⭐⭐⭐⭐🌟", color: "hover:bg-green-700", img: "/assets/node.png" },
+    { name: "Python", stars: "⭐⭐⭐⭐", color: "hover:bg-orange-700", img: "/assets/python.png" },
 ];
 
 const projects = [
