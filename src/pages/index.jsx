@@ -110,6 +110,29 @@ const Home = memo(() => {
                             ))}
                         </div>
 
+                        {/* Writing */}
+                        <div className="w-full flex flex-col items-center justify-center mt-24 mb-10">
+                            <span className="text-xs font-bold tracking-widest uppercase text-indigo-500 mb-3">Writing</span>
+                            <h3 className="text-4xl lg:text-6xl font-semibold text-center leading-normal w-full lg:w-10/12">
+                                Articles
+                            </h3>
+                        </div>
+
+                        <a href="/ai-article" className="w-full group border border-gray-100 rounded-2xl p-5 lg:p-8 shadow-sm hover:-translate-y-1 transition-all duration-300 flex flex-col gap-4">
+                            <span className="text-xs font-bold tracking-widest uppercase text-indigo-500">Artificial Intelligence</span>
+                            <h2 className="text-lg sm:text-xl lg:text-2xl font-extrabold text-black leading-snug group-hover:text-indigo-600 transition-colors duration-200">
+                                Artificial Intelligence: When does innovation become an Abomination?
+                            </h2>
+                            <p className="text-gray-500 leading-relaxed line-clamp-3 text-sm sm:text-base">
+                                Since the popularization of ChatGPT in 2022, generative Artificial Intelligence has become part of the daily routine of the global population. The first to adopt this technology were software developers, writers, and professionals from different fields...
+                            </p>
+                            <div className="flex flex-wrap items-center gap-2 text-xs sm:text-sm text-gray-400 font-medium pt-1 border-t border-gray-100">
+                                <span>Hector Rodrigues da Silva</span>
+                                <span>27/12/2026</span>
+                                <span className="sm:ml-auto text-indigo-500 font-semibold group-hover:underline">Read article</span>
+                            </div>
+                        </a>
+
                         {/* Projects */}
                         <div className="w-full flex flex-col items-center justify-center mt-24 mb-4">
                             <span className="text-xs font-bold tracking-widest uppercase text-indigo-500 mb-3">Portfolio</span>
