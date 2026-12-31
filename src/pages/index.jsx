@@ -3,14 +3,14 @@ import Head from "next/head";
 import { useScrollY } from "@/hooks/useScrollY";
 
 const tools = [
-    { name: "Figma", stars: "⭐⭐⭐⭐🌟", color: "hover:bg-red-500", img: "/assets/figma.png" },
-    { name: "Next.js", stars: "⭐⭐⭐⭐", color: "hover:bg-black", img: "/assets/next.png" },
-    { name: "React", stars: "⭐⭐⭐⭐🌟", color: "hover:bg-blue-500", img: "/assets/react.webp" },
-    { name: "TypeScript", stars: "⭐⭐⭐⭐", color: "hover:bg-blue-700", img: "/assets/typescript.jpg" },
-    { name: "Webpack", stars: "⭐⭐⭐⭐🌟", color: "hover:bg-sky-700", img: "/assets/webpack.png" },
-    { name: "Vite", stars: "⭐⭐⭐⭐", color: "hover:bg-purple-700", img: "/assets/vite.png" },
-    { name: "Node.js", stars: "⭐⭐⭐⭐🌟", color: "hover:bg-green-700", img: "/assets/node.png" },
-    { name: "Python", stars: "⭐⭐⭐⭐", color: "hover:bg-orange-700", img: "/assets/python.png" },
+    { name: "Figma", stars: "⭐⭐⭐⭐🌟", color: "hover:bg-red-500", img: "/assets/figma.png", href: "https://www.figma.com" },
+    { name: "Next.js", stars: "⭐⭐⭐⭐", color: "hover:bg-black", img: "/assets/next.png", href: "https://nextjs.org" },
+    { name: "React", stars: "⭐⭐⭐⭐🌟", color: "hover:bg-blue-500", img: "/assets/react.webp", href: "https://react.dev" },
+    { name: "TypeScript", stars: "⭐⭐⭐⭐", color: "hover:bg-blue-700", img: "/assets/typescript.jpg", href: "https://www.typescriptlang.org" },
+    { name: "Webpack", stars: "⭐⭐⭐⭐🌟", color: "hover:bg-sky-700", img: "/assets/webpack.png", href: "https://webpack.js.org" },
+    { name: "Vite", stars: "⭐⭐⭐⭐", color: "hover:bg-purple-700", img: "/assets/vite.png", href: "https://vite.dev" },
+    { name: "Node.js", stars: "⭐⭐⭐⭐🌟", color: "hover:bg-green-700", img: "/assets/node.png", href: "https://nodejs.org" },
+    { name: "Python", stars: "⭐⭐⭐⭐", color: "hover:bg-orange-700", img: "/assets/python.png", href: "https://www.python.org" },
 ];
 
 const projects = [
@@ -96,8 +96,8 @@ const Home = memo(() => {
                         </div>
 
                         <div className="w-full grid grid-cols-2 lg:grid-cols-4 gap-4">
-                            {tools.map(({ name, stars, color, img }) => (
-                                <div key={name} className={`relative group overflow-hidden rounded-2xl border border-gray-100 shadow-sm aspect-square`}>
+                            {tools.map(({ name, stars, color, img, href }) => (
+                                <a key={name} href={href} target="_blank" className={`relative group overflow-hidden rounded-2xl border border-gray-100 shadow-sm aspect-square block`}>
                                     <img src={img} className="h-full w-full object-cover" alt={name}/>
                                     <div className={`absolute inset-0 bg-transparent ${color} opacity-0 group-hover:opacity-90 transition-all duration-300 flex flex-col items-center justify-center gap-1`}>
                                         <span className="text-white font-bold text-xl translate-y-3 group-hover:translate-y-0 transition-transform duration-300">{name}</span>
@@ -106,7 +106,7 @@ const Home = memo(() => {
                                     <div className="absolute bottom-0 left-0 right-0 bg-gradient-to-t from-black/60 to-transparent p-3 group-hover:opacity-0 transition-opacity duration-300">
                                         <span className="text-white font-bold text-sm">{name}</span>
                                     </div>
-                                </div>
+                                </a>
                             ))}
                         </div>
 
